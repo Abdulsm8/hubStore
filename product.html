@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Products | HubStore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="bg-white shadow sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="home.html" class="text-3xl font-bold">
+                Hu<span class="text-green-700">bStore</span>
+            </a>
+
+            <ul class="hidden md:flex gap-8 font-semibold">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html" class="text-green-700">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="order-tracking.html">Track Order</a></li>
+                <li><a href="about.html">About</a></li>
+
+                <li class="relative">
+                    <button id="accountBtn" class="flex items-center gap-1">
+                        Account <i class="fa fa-caret-down"></i>
+                    </button>
+                    <div id="accountMenu" class="absolute right-0 mt-2 w-44 bg-white shadow-lg rounded hidden">
+                        <a href="login.html" class="block px-4 py-2 hover:bg-gray-100">Login</a>
+                        <a href="signup.html" class="block px-4 py-2 hover:bg-gray-100">Signup</a>
+                        <a href="adminDashboard.html" class="block px-4 py-2 text-red-600 hover:bg-gray-100">Admin</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ================= HEADER ================= -->
+    <header class="bg-green-800 text-white py-16 text-center">
+        <h1 class="text-4xl font-bold mb-2">Our Products</h1>
+        <p>Browse quality items available nationwide</p>
+    </header>
+
+    <!-- ================= SEARCH & FILTER ================= -->
+    <section class="max-w-7xl mx-auto px-6 py-8">
+        <div class="flex flex-col md:flex-row gap-4">
+            <input id="searchInput" type="text" placeholder="Search products..." class="flex-1 p-3 rounded border">
+
+            <select id="categoryFilter" class="p-3 rounded border">
+                <option value="all">All Categories</option>
+                <option value="caps">Caps</option>
+                <option value="atamfa">Atamfa</option>
+                <option value="abaya">Abaya & Jallabiya</option>
+                <option value="lace">Lace</option>
+                <option value="bed">Bed</option>
+                <option value="box">Box</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- ================= PRODUCT GRID ================= -->
+    <section id="productContainer" class="max-w-7xl mx-auto px-6 pb-20 grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+
+        <!-- CAPS -->
+        <div class="product caps bg-white p-4 shadow rounded">
+            <img src="images/1.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Dara Cap</h3>
+            <p class="text-sm">₦15,000</p>
+            <button onclick="addToCart('Dara Cap',15000)" class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product caps bg-white p-4 shadow rounded">
+            <img src="images/2.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Dara Cap</h3>
+            <p class="text-sm">₦19,000</p>
+            <button onclick="addToCart('Dara Cap',19000)" class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product caps bg-white p-4 shadow rounded">
+            <img src="images/3.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Dara Cap</h3>
+            <p class="text-sm">₦25,000</p>
+            <button onclick="addToCart('Dara Cap',25000)" class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product caps bg-white p-4 shadow rounded">
+            <img src="images/4.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Dara Yar Maiduguri</h3>
+            <p class="text-sm">₦45,000</p>
+            <button onclick="addToCart('Dara Yar Maiduguri',45000)"
+                class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- ATAMFA -->
+        <div class="product atamfa bg-white p-4 shadow rounded">
+            <img src="images/IMG-20251102-WA0001.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Holland Wax</h3>
+            <p class="text-sm">₦85,000</p>
+            <button onclick="addToCart('Holland Wax',85000)" class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product atamfa bg-white p-4 shadow rounded">
+            <img src="images/IMG-20251102-WA0002.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Holland Wax</h3>
+            <p class="text-sm">₦35,000</p>
+            <button onclick="addToCart('Holland Wax',35000)" class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- ABAYA -->
+        <div class="product abaya bg-white p-4 shadow rounded">
+            <img src="images/IMG-20251102-WA0011.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Dubai Abaya</h3>
+            <p class="text-sm">₦215,000</p>
+            <button onclick="addToCart('Dubai Abaya',215000)" class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- LACE -->
+        <div class="product lace bg-white p-4 shadow rounded">
+            <img src="images/IMG-20251102-WA0067.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Korean Lace</h3>
+            <p class="text-sm">₦315,000</p>
+            <button onclick="addToCart('Korean Lace',315000)" class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- BED -->
+        <div class="product bed bg-white p-4 shadow rounded">
+            <img src="images/IMG-20251102-WA0007.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Japanese Bed</h3>
+            <p class="text-sm">₦1,505,000</p>
+            <button onclick="addToCart('Japanese Bed',1505000)"
+                class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- BOX -->
+        <div class="product box bg-white p-4 shadow rounded">
+            <img src="images/IMG-20251102-WA0031.jpg" class="rounded mb-3">
+            <h3 class="font-bold">Japanese Box</h3>
+            <p class="text-sm">₦95,000</p>
+            <button onclick="addToCart('Japanese Box',95000)" class="w-full bg-green-700 text-white py-2 mt-3 rounded">
+                Add to Cart
+            </button>
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-900 text-white text-center py-6">
+        © 2025 HubStore. All rights reserved.
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        /* Account dropdown */
+        const btn = document.getElementById("accountBtn");
+        const menu = document.getElementById("accountMenu");
+
+        btn.onclick = () => menu.classList.toggle("hidden");
+        document.addEventListener("click", e => {
+            if (!btn.contains(e.target) && !menu.contains(e.target)) {
+                menu.classList.add("hidden");
+            }
+        });
+
+        /* Cart */
+        function addToCart(name, price) {
+            const cart = JSON.parse(localStorage.getItem("cart")) || [];
+            cart.push({ name, price });
+            localStorage.setItem("cart", JSON.stringify(cart));
+            alert("Added to cart");
+        }
+
+        /* Search & Filter */
+        const searchInput = document.getElementById("searchInput");
+        const categoryFilter = document.getElementById("categoryFilter");
+        const products = document.querySelectorAll(".product");
+
+        function filterProducts() {
+            const search = searchInput.value.toLowerCase();
+            const category = categoryFilter.value;
+
+            products.forEach(p => {
+                const name = p.innerText.toLowerCase();
+                const matchSearch = name.includes(search);
+                const matchCategory = category === "all" || p.classList.contains(category);
+
+                p.style.display = (matchSearch && matchCategory) ? "block" : "none";
+            });
+        }
+
+        searchInput.addEventListener("input", filterProducts);
+        categoryFilter.addEventListener("change", filterProducts);
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard | HubStore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- ================= TOP NAV ================= -->
+    <header class="bg-white shadow fixed w-full z-40">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">
+                Hu<span class="text-green-700">bStore</span> Admin
+            </h1>
+
+            <div class="flex items-center gap-4">
+                <span class="font-semibold">Admin</span>
+                <a href="home.html" class="text-sm text-red-600">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= LAYOUT ================= -->
+    <div class="flex pt-20">
+
+        <!-- ===== SIDEBAR ===== -->
+        <aside class="w-64 bg-gray-900 text-white min-h-screen fixed">
+            <nav class="mt-6 space-y-2">
+                <a href="#dashboard" class="block px-6 py-3 bg-green-700">Dashboard</a>
+                <a href="#products" class="block px-6 py-3 hover:bg-gray-700">Products</a>
+                <a href="#orders" class="block px-6 py-3 hover:bg-gray-700">Orders</a>
+                <a href="#users" class="block px-6 py-3 hover:bg-gray-700">Users</a>
+                <a href="index.html" class="block px-6 py-3 hover:bg-red-600">Back to Store</a>
+            </nav>
+        </aside>
+
+        <!-- ===== MAIN CONTENT ===== -->
+        <main class="ml-64 flex-1 p-8">
+
+            <!-- ================= DASHBOARD ================= -->
+            <section id="dashboard">
+                <h2 class="text-3xl font-bold mb-6">Dashboard Overview</h2>
+
+                <div class="grid md:grid-cols-4 gap-6 mb-10">
+                    <div class="bg-white p-6 rounded shadow">
+                        <p class="text-sm text-gray-500">Total Orders</p>
+                        <h3 class="text-3xl font-bold">1,248</h3>
+                    </div>
+
+                    <div class="bg-white p-6 rounded shadow">
+                        <p class="text-sm text-gray-500">Total Revenue</p>
+                        <h3 class="text-3xl font-bold text-green-700">₦12,450,000</h3>
+                    </div>
+
+                    <div class="bg-white p-6 rounded shadow">
+                        <p class="text-sm text-gray-500">Products</p>
+                        <h3 class="text-3xl font-bold">86</h3>
+                    </div>
+
+                    <div class="bg-white p-6 rounded shadow">
+                        <p class="text-sm text-gray-500">Customers</p>
+                        <h3 class="text-3xl font-bold">942</h3>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= PRODUCTS ================= -->
+            <section id="products" class="mb-16">
+                <h2 class="text-2xl font-bold mb-4">Product Management</h2>
+
+                <input type="text" placeholder="Search product..." class="p-3 border rounded w-full mb-4">
+
+                <div class="overflow-x-auto bg-white shadow rounded">
+                    <table class="w-full text-left border-collapse">
+                        <thead class="bg-gray-200">
+                            <tr>
+                                <th class="p-3">Product</th>
+                                <th class="p-3">Category</th>
+                                <th class="p-3">Price</th>
+                                <th class="p-3">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t">
+                                <td class="p-3">Dara Cap</td>
+                                <td class="p-3">Caps</td>
+                                <td class="p-3">₦15,000</td>
+                                <td class="p-3 text-green-600">Active</td>
+                            </tr>
+                            <tr class="border-t">
+                                <td class="p-3">Dubai Abaya</td>
+                                <td class="p-3">Abaya</td>
+                                <td class="p-3">₦215,000</td>
+                                <td class="p-3 text-green-600">Active</td>
+                            </tr>
+                            <tr class="border-t">
+                                <td class="p-3">Japanese Bed</td>
+                                <td class="p-3">Furniture</td>
+                                <td class="p-3">₦1,505,000</td>
+                                <td class="p-3 text-yellow-600">Low Stock</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- ================= ORDERS ================= -->
+            <section id="orders" class="mb-16">
+                <h2 class="text-2xl font-bold mb-4">Orders</h2>
+
+                <div class="overflow-x-auto bg-white shadow rounded">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-200">
+                            <tr>
+                                <th class="p-3">Order ID</th>
+                                <th class="p-3">Customer</th>
+                                <th class="p-3">Amount</th>
+                                <th class="p-3">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t">
+                                <td class="p-3">HS-10231</td>
+                                <td class="p-3">Amina Bello</td>
+                                <td class="p-3">₦95,000</td>
+                                <td class="p-3 text-blue-600">Processing</td>
+                            </tr>
+                            <tr class="border-t">
+                                <td class="p-3">HS-10232</td>
+                                <td class="p-3">Muhammad S.</td>
+                                <td class="p-3">₦315,000</td>
+                                <td class="p-3 text-green-600">Delivered</td>
+                            </tr>
+                            <tr class="border-t">
+                                <td class="p-3">HS-10233</td>
+                                <td class="p-3">Zainab Musa</td>
+                                <td class="p-3">₦1,505,000</td>
+                                <td class="p-3 text-red-600">Cancelled</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- ================= USERS ================= -->
+            <section id="users">
+                <h2 class="text-2xl font-bold mb-4">Registered Users</h2>
+
+                <div class="bg-white shadow rounded p-4">
+                    <ul class="space-y-3">
+                        <li>👤 Abdullahi Musa</li>
+                        <li>👤 Amina Bello</li>
+                        <li>👤 Sadiq Lawal</li>
+                        <li>👤 Zainab Mohammed</li>
+                    </ul>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+
+</html>
